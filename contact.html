@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Contact | Prerna Wellfare Foundation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-[#fdfbf7] text-gray-800 flex flex-col min-h-screen">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300 border-b border-amber-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2 group">
+                <div class="w-12 h-12 bg-gradient-to-br from-amber-600 to-amber-800 rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-md group-hover:scale-105 transition duration-300 font-sans">P</div>
+                <div class="font-sans">
+                    <h1 class="text-xl font-bold text-gray-800 leading-tight group-hover:text-amber-700 transition">Prerna Wellfare</h1>
+                    <span class="text-xs text-amber-600 font-bold tracking-widest uppercase">Foundation</span>
+                </div>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-sans">
+                <a href="index.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Home</a>
+                <a href="team.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Team</a>
+                <a href="work.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Our Work</a>
+                <a href="blog.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Blog</a>
+                <!-- Active State -->
+                <a href="contact.html" class="text-amber-700 font-bold border-b-2 border-amber-600">About & Contact</a>
+                
+                <a href="https://wa.me/919479858698?text=Hello Prerna Foundation, I want to volunteer!" target="_blank" 
+                   class="bg-gradient-to-r from-amber-600 to-yellow-600 text-white px-6 py-2 rounded-full font-medium hover:from-amber-700 hover:to-yellow-700 transition shadow-lg transform hover:-translate-y-1 flex items-center">
+                    Volunteer <i class="fas fa-hand-holding-heart ml-2"></i>
+                </a>
+            </div>
+            <button class="md:hidden text-2xl text-gray-700 hover:text-amber-700 transition" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-amber-100 p-4 flex flex-col space-y-4 shadow-lg font-sans">
+            <a href="index.html" class="text-gray-600 hover:text-amber-600">Home</a>
+            <a href="team.html" class="text-gray-600 hover:text-amber-600">Team</a>
+            <a href="work.html" class="text-gray-600 hover:text-amber-600">Our Work</a>
+            <a href="blog.html" class="text-gray-600 hover:text-amber-600">Blog</a>
+            <a href="contact.html" class="text-amber-700 font-semibold">Contact</a>
+            <a href="https://wa.me/919479858698" class="text-amber-700 font-bold">Volunteer Now</a>
+        </div>
+    </nav>
+
+    <!-- ================= HERO HEADER ================= -->
+    <header class="relative bg-[#2a1c15] text-white py-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#3d2b1f] via-[#2a1c15] to-black opacity-90"></div>
+        <div class="absolute -top-10 -left-10 w-40 h-40 bg-amber-600 rounded-full blur-3xl opacity-20"></div>
+
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-xl">Our Roots & Reach</h1>
+            <p class="text-amber-100 text-lg max-w-2xl mx-auto font-light font-sans">
+                Meet the visionaries behind Prerna and connect with us to be a part of the change.
+            </p>
+        </div>
+    </header>
+
+    <!-- ================= FOUNDERS SECTION ================= -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-widest text-sm font-sans">Leadership</span>
+                <h2 class="text-3xl font-bold text-gray-800 mt-2">The Minds Behind The Mission</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto mt-4 rounded"></div>
+            </div>
+
+            <!-- Founder 1 -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-20">
+                <div class="md:w-1/3 flex justify-center">
+                    <div class="relative w-64 h-64">
+                        <div class="absolute inset-0 border-2 border-amber-400 rounded-full transform translate-x-3 translate-y-3"></div>
+                        <!-- INSTRUCTION: Replace with Founder 1 Image -->
+                        <img src="founder1.jpeg" alt="Founder 1" class="w-full h-full object-cover rounded-full shadow-xl relative z-10 border-4 border-white">
+                    </div>
+                </div>
+                <div class="md:w-2/3 text-center md:text-left">
+                    <h3 class="text-2xl font-bold text-gray-800">Om Mishra</h3>
+                    <p class="text-amber-600 font-medium mb-4 font-sans uppercase tracking-wide text-sm">Co-Founder & President</p>
+                    <p class="text-gray-600 leading-relaxed font-sans mb-4">
+                        With a vision to bridge the gap between urban resources and rural needs, she started Prerna to ensure no woman is left behind due to lack of knowledge. He brings 10 years of social work experience to the table, believing that empathy is the strongest tool for change.
+                    </p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Signature_sample.svg/1200px-Signature_sample.svg.png" class="h-10 opacity-60 mx-auto md:mx-0" alt="Signature">
+                </div>
+            </div>
+
+            <!-- Founder 2 -->
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/3 flex justify-center">
+                    <div class="relative w-64 h-64">
+                        <div class="absolute inset-0 border-2 border-amber-400 rounded-full transform -translate-x-3 translate-y-3"></div>
+                        <!-- INSTRUCTION: Replace with Founder 2 Image -->
+                        <img src="founder2.jpeg" alt="Founder 2" class="w-full h-full object-cover rounded-full shadow-xl relative z-10 border-4 border-white">
+                    </div>
+                </div>
+                <div class="md:w-2/3 text-center md:text-right">
+                    <h3 class="text-2xl font-bold text-gray-800">Ankush Namdeo</h3>
+                    <p class="text-amber-600 font-medium mb-4 font-sans uppercase tracking-wide text-sm">Co-Founder & Director</p>
+                    <p class="text-gray-600 leading-relaxed font-sans mb-4">
+                        Believing that technology is the key to modern empowerment, he focuses on the implementation of digital strategies. His dedication ensures that our operations run smoothly, funds are managed transparently, and our EdTech programs reach the most remote corners of Madhya Pradesh.
+                    </p>
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Signature_sample.svg/1200px-Signature_sample.svg.png" class="h-10 opacity-60 mx-auto md:ml-auto md:mr-0" alt="Signature">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="py-20 bg-amber-50 relative">
+        <!-- Abstract Decoration -->
+        <div class="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-white to-transparent"></div>
+
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row border border-amber-100">
+                
+                <!-- Contact Info Side (Dark) -->
+                <div class="md:w-5/12 bg-[#2a1c15] text-white p-10 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        <p class="text-amber-100 mb-8 font-sans text-sm">
+                            Have a question or want to collaborate? Fill out the form or reach out to us directly. We'd love to hear from you.
+                        </p>
+                        
+                        <div class="space-y-6 font-sans">
+                            <div class="flex items-start">
+                                <i class="fas fa-phone mt-1 mr-4 text-amber-500 text-lg"></i>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase">Phone</p>
+                                    <p class="font-medium">+91 94798 58698</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope mt-1 mr-4 text-amber-500 text-lg"></i>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase">Email</p>
+                                    <p class="font-medium">prernawellfarefoundation@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt mt-1 mr-4 text-amber-500 text-lg"></i>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase">Office</p>
+                                    <p class="font-medium">Satna,<br>Madhya Pradesh, 485001</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="relative z-10 mt-10 flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-amber-600 transition"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form Side (Light) -->
+                <div class="md:w-7/12 p-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Send us a Message</h3>
+                    
+                    <form id="contactForm" class="space-y-6 font-sans">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition" placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <select id="subject" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amber-500 transition bg-white">
+                                <option>I want to Volunteer</option>
+                                <option>I want to Donate</option>
+                                <option>General Inquiry</option>
+                                <option>Partnership</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition" placeholder="How can we help you?"></textarea>
+                        </div>
+                        
+                        <button type="button" onclick="sendToWhatsapp()" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-lg shadow-lg hover:shadow-green-500/30 transition transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-xl"></i> Send Message via WhatsApp
+                        </button>
+                        <p class="text-xs text-gray-500 text-center mt-4">We will reply to you on WhatsApp as soon as possible.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MAP SECTION (Visual Only) ================= -->
+    <section class="h-64 w-full bg-gray-200 relative">
+        <!-- Using a static map image for demonstration as Google Maps API requires key -->
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover grayscale opacity-60">
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="bg-white p-4 rounded-full shadow-xl animate-bounce">
+                <i class="fas fa-map-marker-alt text-4xl text-amber-600"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#1f1510] text-gray-400 py-12 border-t border-gray-800 font-sans">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                     <div class="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+                     <h3 class="text-white font-bold text-lg">Prerna Wellfare</h3>
+                </div>
+                <p class="text-sm leading-relaxed mb-4">
+                    Empowering women through health & hygiene. Building awareness with knowledge & technology.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Home</a></li>
+                    <li><a href="team.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Our Team</a></li>
+                    <li><a href="work.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Initiatives</a></li>
+                    <li><a href="blog.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Contact</h3>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start"><i class="fas fa-phone mt-1 mr-3 text-amber-500"></i> +91 94798 58698</li>
+                    <li class="flex items-start"><i class="fas fa-envelope mt-1 mr-3 text-amber-500"></i> prernawellfarefoundation@gmail.com</li>
+                    <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-amber-500"></i> Satna, Madhya Pradesh</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-400 hover:text-white transition duration-300"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-xs text-gray-500">
+            &copy; 2025 Prerna Wellfare Foundation. Designed with <i class="fas fa-heart text-amber-600"></i> for a cause.
+        </div>
+    </footer>
+
+    <!-- Script for WhatsApp Redirect -->
+    <script>
+        function sendToWhatsapp() {
+            // Get values from form
+            var name = document.getElementById('name').value;
+            var phone = document.getElementById('phone').value;
+            var subject = document.getElementById('subject').value;
+            var message = document.getElementById('message').value;
+
+            // Validate simple
+            if(name === "" || message === "") {
+                alert("Please fill in your Name and Message at least.");
+                return;
+            }
+
+            // Construct the text message
+            var text = "Hello Prerna Foundation,%0A%0A" + 
+                       "My name is *" + name + "*." + "%0A" + 
+                       "Phone: " + phone + "%0A" + 
+                       "Subject: " + subject + "%0A" + 
+                       "Message: " + message;
+
+            // Redirect to WhatsApp
+            // Note: 91 is India code, 9479858698 is your number
+            var url = "https://wa.me/919479858698?text=" + text;
+            
+            // Open in new tab
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>

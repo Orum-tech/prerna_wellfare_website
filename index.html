@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Prerna Wellfare Foundation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(30, 20, 10, 0.7), rgba(40, 30, 10, 0.6));
+        }
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Custom Accordion Styles for FAQ */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-[#fdfbf7] text-gray-800">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300 border-b border-amber-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2 group">
+                <!-- Brownish-Amber Logo Background -->
+                <div class="w-12 h-12 bg-gradient-to-br from-amber-600 to-amber-800 rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-md group-hover:scale-105 transition duration-300">P</div>
+                <div>
+                    <h1 class="text-xl font-bold text-gray-800 leading-tight group-hover:text-amber-700 transition">Prerna Wellfare</h1>
+                    <span class="text-xs text-amber-600 font-bold tracking-widest uppercase">Foundation</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-amber-700 font-bold border-b-2 border-amber-600">Home</a>
+                <a href="team.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Team</a>
+                <a href="work.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Our Work</a>
+                <a href="blog.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Blog</a>
+                <a href="contact.html" class="text-gray-600 hover:text-amber-600 font-medium transition">About & Contact</a>
+                
+                <!-- Volunteer Button (WhatsApp) -->
+                <a href="https://wa.me/919479858698?text=Hello Prerna Foundation, I want to volunteer!" target="_blank" 
+                   class="bg-gradient-to-r from-amber-600 to-yellow-600 text-white px-6 py-2 rounded-full font-medium hover:from-amber-700 hover:to-yellow-700 transition shadow-lg transform hover:-translate-y-1 flex items-center">
+                    Volunteer <i class="fas fa-hand-holding-heart ml-2"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-2xl text-gray-700 hover:text-amber-700 transition" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-amber-100 p-4 flex flex-col space-y-4 shadow-lg">
+            <a href="index.html" class="text-amber-700 font-semibold">Home</a>
+            <a href="team.html" class="text-gray-600 hover:text-amber-600">Team</a>
+            <a href="work.html" class="text-gray-600 hover:text-amber-600">Our Work</a>
+            <a href="blog.html" class="text-gray-600 hover:text-amber-600">Blog</a>
+            <a href="contact.html" class="text-gray-600 hover:text-amber-600">Contact</a>
+            <a href="https://wa.me/919479858698" class="text-amber-700 font-bold">Volunteer Now</a>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <!-- INSTRUCTION: Replace the URL below with your main background image -->
+    <header class="relative w-full h-[85vh] bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-overlay absolute inset-0 flex flex-col justify-center items-center text-center px-4">
+            <span class="text-yellow-300 uppercase tracking-[0.2em] mb-4 font-bold text-sm md:text-base animate-pulse bg-black/20 px-3 py-1 rounded-full backdrop-blur-sm border border-yellow-500/30">Educate. Empower. Uplift.</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
+                Building A Better Future<br> 
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-amber-400">One Step at a Time</span>
+            </h1>
+            <p class="text-gray-100 text-lg md:text-xl max-w-2xl mb-10 font-light drop-shadow-md">
+                We are dedicated to women's health, bridging the digital divide through EdTech, and ensuring no child sleeps hungry. Join the movement of change today.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4">
+                <a href="#mission" class="bg-white text-amber-800 px-8 py-3 rounded-full font-bold hover:bg-amber-50 transition shadow-xl border border-transparent hover:border-amber-200">
+                    Read Our Mission
+                </a>
+                <a href="https://wa.me/919479858698" class="bg-amber-600/90 backdrop-blur-sm text-white px-8 py-3 rounded-full font-bold hover:bg-amber-700 transition shadow-xl border border-amber-500">
+                    Join as Volunteer
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ABOUT / MISSION ================= -->
+    <section id="mission" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <!-- INSTRUCTION: Replace with an image of your team working or a general NGO image -->
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About Us" class="rounded-lg shadow-2xl relative z-10 w-full h-auto object-cover border-4 border-white">
+                        <!-- Decorative box behind image -->
+                        <div class="absolute -bottom-4 -right-4 w-full h-full border-4 border-amber-400 rounded-lg -z-0"></div>
+                        <div class="absolute -top-4 -left-4 w-20 h-20 bg-yellow-100 rounded-full -z-0 opacity-60"></div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h4 class="text-amber-600 font-bold uppercase tracking-wide mb-2 flex items-center gap-2">
+                        <span class="w-8 h-[2px] bg-amber-600 inline-block"></span> Who We Are
+                    </h4>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Prerna Wellfare Foundation</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        We are a passionate group of changemakers committed to bridging the gap between privilege and need. Started by a small group of students, our foundation stands on three strong pillars: <strong class="text-amber-700">Health, Technology, and Compassion.</strong>
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        From teaching a rural woman how to use a smartphone for her safety, to ensuring a street child doesn't sleep hungry, and breaking the taboos around menstrual hygiene—Prerna is everywhere where hope is needed. We believe in "Seva Parmo Dharma" and strive to bring smiles to faces that have been forgotten by society.
+                    </p>
+                    <a href="work.html" class="text-amber-700 font-bold hover:text-amber-900 flex items-center group">
+                        Explore Our Work <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition text-yellow-500"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3 PILLARS (FOCUS AREAS) ================= -->
+    <section class="py-20 bg-gradient-to-b from-amber-50 to-white">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-800">Our Core Focus Areas</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded"></div>
+            <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We channel our resources into areas that create the most sustainable impact on society.</p>
+        </div>
+        
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1: Health (Amber/Brown Theme) -->
+            <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-amber-600 group hover:-translate-y-2">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 mx-auto group-hover:bg-amber-600 transition duration-300">
+                    <i class="fas fa-heartbeat text-2xl text-amber-600 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-800">Women's Health & Hygiene</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Breaking stigmas around menstruation. We distribute sanitary kits and conduct awareness camps to ensure every woman lives with dignity.
+                </p>
+            </div>
+
+            <!-- Card 2: EdTech (Yellow Theme) -->
+            <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-yellow-500 group hover:-translate-y-2">
+                <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6 mx-auto group-hover:bg-yellow-500 transition duration-300">
+                    <i class="fas fa-laptop-code text-2xl text-yellow-600 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-800">EdTech Awareness</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Connecting rural India with Digital India. We teach digital literacy, helping women and kids use technology for education and employment.
+                </p>
+            </div>
+
+            <!-- Card 3: Food Drive (Orange/Brown Theme) -->
+            <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-orange-600 group hover:-translate-y-2">
+                <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6 mx-auto group-hover:bg-orange-600 transition duration-300">
+                    <i class="fas fa-utensils text-2xl text-orange-600 group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-gray-800">Feeding the Hungry</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Compassion in action. Our volunteers organize weekly food drives to feed street children and homeless individuals in our city.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= IMPACT STATS ================= -->
+    <section class="py-16 bg-[#3d2b1f] text-white relative overflow-hidden">
+        <!-- Background decorative circles -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-amber-600 rounded-full opacity-10 -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-yellow-500 rounded-full opacity-10 translate-x-1/3 translate-y-1/3"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-white/10">
+                <!-- Stat 1 -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold text-amber-400 mb-2">10+</div>
+                    <div class="text-sm md:text-base text-gray-300 uppercase tracking-wide font-medium">Target Villages</div>
+                </div>
+                <!-- Stat 2 -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">50+</div>
+                    <div class="text-sm md:text-base text-gray-300 uppercase tracking-wide font-medium">Active Volunteers</div>
+                </div>
+                <!-- Stat 3 -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold text-orange-400 mb-2">Start</div>
+                    <div class="text-sm md:text-base text-gray-300 uppercase tracking-wide font-medium">New Journey</div>
+                </div>
+                <!-- Stat 4 -->
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold text-green-400 mb-2">24/7</div>
+                    <div class="text-sm md:text-base text-gray-300 uppercase tracking-wide font-medium">Dedication</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= NEW SECTION: HOW WE WORK ================= -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-widest text-sm">Our Process</span>
+                <h2 class="text-3xl font-bold text-gray-800 mt-2">How We Make An Impact</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto mt-4 rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <!-- Step 1 -->
+                <div class="relative">
+                    <div class="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-amber-200">
+                        <span class="text-3xl font-bold text-amber-700">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Identify</h3>
+                    <p class="text-gray-600 mt-2 text-sm">We survey rural areas to find families in dire need of health or educational support.</p>
+                </div>
+                 <!-- Step 2 -->
+                 <div class="relative">
+                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-yellow-200">
+                        <span class="text-3xl font-bold text-yellow-700">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Plan</h3>
+                    <p class="text-gray-600 mt-2 text-sm">Our core team creates a roadmap for resource gathering and volunteer allocation.</p>
+                </div>
+                 <!-- Step 3 -->
+                 <div class="relative">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-orange-200">
+                        <span class="text-3xl font-bold text-orange-700">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Execute</h3>
+                    <p class="text-gray-600 mt-2 text-sm">We hit the ground running. Distribution drives, workshops, and camps are conducted.</p>
+                </div>
+                 <!-- Step 4 -->
+                 <div class="relative">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-green-200">
+                        <span class="text-3xl font-bold text-green-700">4</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Sustain</h3>
+                    <p class="text-gray-600 mt-2 text-sm">We don't just leave. We follow up to ensure the technology or knowledge is being used.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= RECENT ACTIVITIES (GALLERY) ================= -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800">Recent Activities</h2>
+                    <p class="text-gray-500 mt-2">Glimpses from our latest ground work.</p>
+                </div>
+                <a href="work.html" class="hidden md:block text-amber-700 font-semibold hover:text-amber-900 transition mt-4 md:mt-0">
+                    View All Gallery <i class="fas fa-long-arrow-alt-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gallery Item 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-72 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Food Drive" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <span class="bg-orange-600 text-white text-xs px-3 py-1 rounded-full mb-3 inline-block font-semibold tracking-wide">Food Drive</span>
+                        <h3 class="text-white font-bold text-xl">Sunday Meal Distribution</h3>
+                        <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition duration-300">Feeding 100+ kids in slum areas.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-72 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hygiene Camp" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <span class="bg-amber-600 text-white text-xs px-3 py-1 rounded-full mb-3 inline-block font-semibold tracking-wide">Health</span>
+                        <h3 class="text-white font-bold text-xl">Village Hygiene Workshop</h3>
+                        <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition duration-300">Educating women on menstrual health.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer h-72 border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tech Class" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <span class="bg-yellow-600 text-white text-xs px-3 py-1 rounded-full mb-3 inline-block font-semibold tracking-wide">EdTech</span>
+                        <h3 class="text-white font-bold text-xl">Computer Basics Class</h3>
+                        <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition duration-300">Digital literacy for rural girls.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="work.html" class="text-amber-700 font-bold border-2 border-amber-700 px-6 py-2 rounded-full hover:bg-amber-700 hover:text-white transition">View All Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= NEW SECTION: UPCOMING EVENTS ================= -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-l-4 border-amber-600 pl-4">Upcoming Events</h2>
+            
+            <div class="flex flex-col md:flex-row gap-6">
+                <!-- Event 1 -->
+                <div class="flex-1 bg-amber-50 rounded-lg p-6 border border-amber-100 flex items-start gap-4">
+                    <div class="bg-white p-3 rounded-lg text-center shadow min-w-[80px]">
+                        <span class="block text-2xl font-bold text-amber-600">15</span>
+                        <span class="block text-xs font-bold text-gray-500 uppercase">Aug</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-800">Independence Day Drive</h3>
+                        <p class="text-sm text-gray-600 mt-1">Distributing stationary kits to 200 children in Village Ratlam. Volunteers needed for packaging.</p>
+                        <a href="https://wa.me/919479858698" class="text-amber-700 text-sm font-bold mt-2 inline-block hover:underline">Register to Volunteer &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="flex-1 bg-yellow-50 rounded-lg p-6 border border-yellow-100 flex items-start gap-4">
+                    <div class="bg-white p-3 rounded-lg text-center shadow min-w-[80px]">
+                        <span class="block text-2xl font-bold text-yellow-600">02</span>
+                        <span class="block text-xs font-bold text-gray-500 uppercase">Oct</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-800">Cleanliness Awareness</h3>
+                        <p class="text-sm text-gray-600 mt-1">Celebrating Gandhi Jayanti by cleaning local school premises and painting walls.</p>
+                        <a href="https://wa.me/919479858698" class="text-yellow-700 text-sm font-bold mt-2 inline-block hover:underline">Register to Volunteer &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= VALUES SECTION ================= -->
+    <section class="py-24 bg-gradient-to-br from-amber-700 to-amber-900 text-white relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">Why We Do <br><span class="text-yellow-400">What We Do?</span></h2>
+                    <p class="text-amber-100 text-lg mb-8 leading-relaxed font-light">
+                        We don't just provide aid; we provide hope. Our approach is transparent, direct, and driven by the community needs.
+                    </p>
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="bg-white/20 p-2 rounded-full mr-4 mt-1">
+                                <i class="fas fa-check text-yellow-300 text-sm"></i>
+                            </div>
+                            <div>
+                                <span class="text-xl font-bold block">100% Transparency</span>
+                                <span class="text-sm text-amber-200">Every rupee is accounted for.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-white/20 p-2 rounded-full mr-4 mt-1">
+                                <i class="fas fa-check text-yellow-300 text-sm"></i>
+                            </div>
+                            <div>
+                                <span class="text-xl font-bold block">Ground-Level Execution</span>
+                                <span class="text-sm text-amber-200">Real work where it matters most.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-6">
+                    <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-md text-center hover:bg-white/20 transition duration-300 border border-white/10">
+                        <i class="fas fa-users text-4xl mb-4 text-yellow-300"></i>
+                        <h4 class="font-bold text-lg">Community</h4>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-md text-center hover:bg-white/20 transition duration-300 border border-white/10">
+                        <i class="fas fa-lightbulb text-4xl mb-4 text-orange-300"></i>
+                        <h4 class="font-bold text-lg">Innovation</h4>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-md text-center hover:bg-white/20 transition duration-300 border border-white/10">
+                        <i class="fas fa-hand-holding-water text-4xl mb-4 text-blue-300"></i>
+                        <h4 class="font-bold text-lg">Hygiene</h4>
+                    </div>
+                    <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-md text-center hover:bg-white/20 transition duration-300 border border-white/10">
+                        <i class="fas fa-seedling text-4xl mb-4 text-green-300"></i>
+                        <h4 class="font-bold text-lg">Growth</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="py-20 bg-[#fdfbf7]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2">Voices from the Community</h2>
+            <p class="text-gray-500 mb-12">The real impact of your support.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-b-4 border-amber-500 relative text-left">
+                    <i class="fas fa-quote-left text-4xl text-amber-100 absolute top-6 right-6"></i>
+                    <p class="text-gray-600 italic mb-6 relative z-10 font-light text-lg">"The sanitary pad distribution helped us a lot. We were unaware of the hygiene risks before Prerna team came."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold">R</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Radha Devi</h4>
+                            <span class="text-xs text-amber-600 font-semibold uppercase">Beneficiary</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex text-yellow-400 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-b-4 border-yellow-500 relative text-left">
+                    <i class="fas fa-quote-left text-4xl text-yellow-100 absolute top-6 right-6"></i>
+                    <p class="text-gray-600 italic mb-6 relative z-10 font-light text-lg">"I learned how to use WhatsApp and Google Pay. Now I can manage my small shop's payments easily."</p>
+                    <div class="flex items-center gap-4">
+                         <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold">M</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Meena Patel</h4>
+                            <span class="text-xs text-yellow-600 font-semibold uppercase">Student</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex text-yellow-400 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-b-4 border-orange-500 relative text-left">
+                    <i class="fas fa-quote-left text-4xl text-orange-100 absolute top-6 right-6"></i>
+                    <p class="text-gray-600 italic mb-6 relative z-10 font-light text-lg">"The food drive is great for kids. But I hope they can come twice a week instead of just Sundays."</p>
+                    <div class="flex items-center gap-4">
+                         <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold">S</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Sunita Verma</h4>
+                            <span class="text-xs text-orange-600 font-semibold uppercase">Local</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 flex text-yellow-400 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- ================= NEW SECTION: FAQ ================= -->
+     <section class="py-20 bg-amber-50">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-3xl font-bold text-gray-800 mb-10 text-center">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <details class="group bg-white rounded-lg shadow-sm">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-gray-800 group-hover:text-amber-600 transition">
+                        How can I join Prerna Wellfare Foundation as a volunteer?
+                        <span class="transform group-open:rotate-180 transition-transform duration-300"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-600 text-sm">
+                        It's very simple! Just click on the "Volunteer" button on the top or the WhatsApp button below. Send us your details, and we will add you to our active volunteers group.
+                    </div>
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="group bg-white rounded-lg shadow-sm">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-gray-800 group-hover:text-amber-600 transition">
+                        Do I need to pay any fee to join?
+                        <span class="transform group-open:rotate-180 transition-transform duration-300"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-600 text-sm">
+                        Absolutely not. Joining Prerna is completely free. We value your time and dedication more than anything else.
+                    </div>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="group bg-white rounded-lg shadow-sm">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-semibold text-gray-800 group-hover:text-amber-600 transition">
+                        Can students participate in the drives?
+                        <span class="transform group-open:rotate-180 transition-transform duration-300"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-600 text-sm">
+                        Yes! Most of our volunteers are students from schools and colleges. We organize drives on weekends (Sundays) so your studies are not disturbed.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA BAR ================= -->
+    <section class="bg-[#2a1c15] text-white py-12 border-t-4 border-amber-600">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-6 md:mb-0">
+                <h2 class="text-2xl font-bold">Ready to make a difference?</h2>
+                <p class="text-gray-400 mt-1">Join our WhatsApp group to get updates on next drive.</p>
+            </div>
+            <a href="https://wa.me/919479858698?text=I want to join Prerna Wellfare!" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-full font-bold transition flex items-center shadow-lg hover:shadow-green-500/30 transform hover:-translate-y-1">
+                <i class="fab fa-whatsapp text-2xl mr-2"></i> <span class="text-lg">Chat on WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#1f1510] text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <!-- Footer Col 1 -->
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                     <div class="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+                     <h3 class="text-white font-bold text-lg">Prerna Wellfare</h3>
+                </div>
+                <p class="text-sm leading-relaxed mb-4">
+                    Empowering women through health & hygiene. Building awareness with knowledge & technology.
+                </p>
+                <p class="text-xs text-gray-600">We're not registered yet ! But still working with the hope to get a innocent smile in an innocent face.</p>
+            </div>
+            <!-- Footer Col 2 -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Home</a></li>
+                    <li><a href="team.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Our Team</a></li>
+                    <li><a href="work.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Initiatives</a></li>
+                    <li><a href="contact.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Contact</a></li>
+                </ul>
+            </div>
+            <!-- Footer Col 3 -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Contact</h3>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start"><i class="fas fa-phone mt-1 mr-3 text-amber-500"></i> +91 94798 58698</li>
+                    <li class="flex items-start"><i class="fas fa-envelope mt-1 mr-3 text-amber-500"></i> prernawellfarefoundation@gmail.com</li>
+                    <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-amber-500"></i> Satna, Madhya Pradesh</li>
+                </ul>
+            </div>
+            <!-- Footer Col 4 -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-400 hover:text-white transition duration-300"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-xs text-gray-500">
+            &copy; 2025 Prerna Wellfare Foundation. Designed with <i class="fas fa-heart text-amber-600"></i> for a cause.
+        </div>
+    </footer>
+
+</body>
+</html>

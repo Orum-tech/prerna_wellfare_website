@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Journal | Prerna Wellfare Foundation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        html { scroll-behavior: smooth; }
+        
+        .blog-card:hover .blog-img {
+            transform: scale(1.05);
+        }
+
+        /* Modal Styles */
+        #blog-modal {
+            transition: opacity 0.3s ease-in-out;
+        }
+        .modal-content {
+            max-height: 90vh;
+        }
+    </style>
+</head>
+<body class="bg-[#fdfbf7] text-gray-800 flex flex-col min-h-screen">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300 border-b border-amber-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2 group">
+                <div class="w-12 h-12 bg-gradient-to-br from-amber-600 to-amber-800 rounded-full flex items-center justify-center text-white font-bold text-2xl shadow-md group-hover:scale-105 transition duration-300 font-sans">P</div>
+                <div class="font-sans">
+                    <h1 class="text-xl font-bold text-gray-800 leading-tight group-hover:text-amber-700 transition">Prerna Wellfare</h1>
+                    <span class="text-xs text-amber-600 font-bold tracking-widest uppercase">Foundation</span>
+                </div>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-sans">
+                <a href="index.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Home</a>
+                <a href="team.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Team</a>
+                <a href="work.html" class="text-gray-600 hover:text-amber-600 font-medium transition">Our Work</a>
+                <a href="blog.html" class="text-amber-700 font-bold border-b-2 border-amber-600">Blog</a>
+                <a href="contact.html" class="text-gray-600 hover:text-amber-600 font-medium transition">About & Contact</a>
+                <a href="https://wa.me/919479858698?text=Hello Prerna Foundation, I want to volunteer!" target="_blank" 
+                   class="bg-gradient-to-r from-amber-600 to-yellow-600 text-white px-6 py-2 rounded-full font-medium hover:from-amber-700 hover:to-yellow-700 transition shadow-lg transform hover:-translate-y-1 flex items-center">
+                    Volunteer <i class="fas fa-hand-holding-heart ml-2"></i>
+                </a>
+            </div>
+            <button class="md:hidden text-2xl text-gray-700 hover:text-amber-700 transition" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-amber-100 p-4 flex flex-col space-y-4 shadow-lg font-sans">
+            <a href="index.html" class="text-gray-600 hover:text-amber-600">Home</a>
+            <a href="team.html" class="text-gray-600 hover:text-amber-600">Team</a>
+            <a href="work.html" class="text-gray-600 hover:text-amber-600">Our Work</a>
+            <a href="blog.html" class="text-amber-700 font-semibold">Blog</a>
+            <a href="contact.html" class="text-gray-600 hover:text-amber-600">Contact</a>
+            <a href="https://wa.me/919479858698" class="text-amber-700 font-bold">Volunteer Now</a>
+        </div>
+    </nav>
+
+    <!-- ================= HERO HEADER ================= -->
+    <header class="relative bg-[#2a1c15] text-white py-24 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-[#3d2b1f] via-[#2a1c15] to-black opacity-90"></div>
+        <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-amber-600 rounded-full blur-3xl opacity-20"></div>
+
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <span class="inline-block py-1 px-3 rounded-full bg-amber-900/50 border border-amber-700 text-amber-300 font-bold tracking-widest uppercase text-xs mb-4 shadow-lg backdrop-blur-sm font-sans">The Journal</span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 drop-shadow-xl">Stories of <span class="italic text-amber-400">Change</span></h1>
+            <p class="text-amber-100 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed font-sans">
+                Insights on health, technology, and social welfare. Read how knowledge is transforming lives in rural India.
+            </p>
+        </div>
+    </header>
+
+    <!-- ================= FEATURED BLOG ================= -->
+    <section class="py-16 -mt-12 relative z-20">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden border border-amber-100 flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 relative h-64 lg:h-auto overflow-hidden group cursor-pointer" onclick="openBlog('featured')">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500 z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1594708767771-a7502209ff51?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Menstrual Health" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    <span class="absolute top-6 left-6 bg-amber-600 text-white text-xs font-bold px-3 py-1 uppercase tracking-wider rounded z-20 font-sans">Featured</span>
+                </div>
+                
+                <div class="lg:w-1/2 p-8 lg:p-12 flex flex-col justify-center">
+                    <div class="flex items-center text-gray-500 text-sm mb-4 font-sans">
+                        <i class="far fa-calendar-alt mr-2"></i> Oct 12, 2024
+                        <span class="mx-2">•</span>
+                        <i class="far fa-clock mr-2"></i> 5 Min Read
+                    </div>
+                    <h2 onclick="openBlog('featured')" class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4 hover:text-amber-700 transition cursor-pointer">
+                        Why Menstrual Hygiene Education is Urgent in Rural India
+                    </h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed font-sans">
+                        It's not just about providing pads; it's about dignity. Millions of girls drop out of school simply because they lack access to hygiene products. Prerna Foundation is changing this narrative.
+                    </p>
+                    <div class="flex items-center justify-between mt-auto">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/100x100/d97706/ffffff?text=SV" class="w-10 h-10 rounded-full mr-3 border border-amber-200">
+                            <div class="font-sans">
+                                <p class="text-sm font-bold text-gray-800">Sneha Verma</p>
+                                <p class="text-xs text-gray-500">Health Specialist</p>
+                            </div>
+                        </div>
+                        <button onclick="openBlog('featured')" class="text-amber-600 font-bold hover:text-amber-800 transition font-sans flex items-center group">
+                            Read Full Story <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CATEGORY FILTERS ================= -->
+    <section class="py-8">
+        <div class="container mx-auto px-6 flex justify-center flex-wrap gap-4 font-sans">
+            <button class="px-6 py-2 rounded-full bg-amber-600 text-white font-medium shadow-lg transform scale-105">All Stories</button>
+            <button class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-amber-500 hover:text-amber-600 transition font-medium">Health & Hygiene</button>
+            <button class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-amber-500 hover:text-amber-600 transition font-medium">EdTech</button>
+            <button class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-amber-500 hover:text-amber-600 transition font-medium">Community</button>
+        </div>
+    </section>
+
+    <!-- ================= BLOG GRID ================= -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Blog Card 1: Myths -->
+                <div onclick="openBlog('myths')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Myths" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-amber-600 uppercase tracking-wide font-sans">Awareness</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">5 Myths About Periods We Need to Stop Believing</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            Superstitions like "Don't enter the temple" affect mental health. Let's look at what science actually says about menstruation.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Prerna Team</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 4 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2: Tech -->
+                <div onclick="openBlog('tech')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tech" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-yellow-600 uppercase tracking-wide font-sans">Technology</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">Smartphones: A Weapon Against Poverty</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            See how a simple Android phone helped Sunita, a vendor in Indore, increase her daily income by 40% using digital payments.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Rohan Gupta</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 6 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3: Nutrition -->
+                <div onclick="openBlog('nutrition')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Nutrition" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-green-600 uppercase tracking-wide font-sans">Health</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">Fighting Anemia: Simple Iron-Rich Diet</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            The solution to anemia isn't just medicine, but local ingredients. Learn how Jaggery and Spinach are changing lives.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Dr. Anjali</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 3 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Blog Card 4: Volunteer Story -->
+                 <div onclick="openBlog('story')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Volunteer" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-orange-600 uppercase tracking-wide font-sans">Story</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">My First Food Drive: A Sunday to Remember</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            "I went there to give food, but I came back with a heart full of gratitude." Read Rahul's inspiring first-hand experience.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Rahul K.</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 5 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 5: NGO Updates -->
+                <div onclick="openBlog('update')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Update" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-blue-600 uppercase tracking-wide font-sans">Update</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">Expansion Plan: 5 New Villages in 2025</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            Prerna Foundation is growing! We have identified 5 new remote villages where we will set up new centers this year.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Admin</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 2 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 6: Winter Drive -->
+                <div onclick="openBlog('event')" class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 blog-card group cursor-pointer hover:shadow-2xl transition duration-300">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Winter" class="w-full h-full object-cover blog-img transition duration-700">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold text-purple-600 uppercase tracking-wide font-sans">Event</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 group-hover:text-amber-700 transition">Winter is Coming: Blanket Donation Drive</h3>
+                        <p class="text-gray-600 text-sm mb-4 font-sans">
+                            The streets get deadly cold in December. Find out how you can donate old sweaters or sponsor a blanket for ₹200.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400 font-sans pt-4 border-t border-gray-100">
+                            <span><i class="far fa-user mr-1"></i> Team Prerna</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 2 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= NEWSLETTER SECTION ================= -->
+    <section class="py-20 bg-amber-600 text-white font-sans">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-2xl mx-auto">
+                <i class="far fa-envelope-open text-5xl mb-6 text-amber-200"></i>
+                <h2 class="text-3xl font-bold mb-4 font-serif">Stay Connected with our Journey</h2>
+                <p class="text-amber-100 mb-8">
+                    We share monthly updates, success stories, and volunteer opportunities. No spam, just hope.
+                </p>
+                <form class="flex flex-col sm:flex-row gap-4" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                    <input type="email" placeholder="Enter your email address" class="flex-grow px-6 py-3 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                    <button type="submit" class="bg-gray-900 hover:bg-gray-800 text-white font-bold py-3 px-8 rounded-full shadow-lg transition transform hover:-translate-y-1">
+                        Work Together
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#1f1510] text-gray-400 py-12 border-t border-gray-800 font-sans">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                     <div class="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+                     <h3 class="text-white font-bold text-lg">Prerna Wellfare</h3>
+                </div>
+                <p class="text-sm leading-relaxed mb-4">
+                    Empowering women through health & hygiene. Building awareness with knowledge & technology.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Home</a></li>
+                    <li><a href="team.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Our Team</a></li>
+                    <li><a href="work.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Initiatives</a></li>
+                    <li><a href="contact.html" class="hover:text-amber-500 transition flex items-center"><i class="fas fa-angle-right mr-2 text-xs"></i> Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Contact</h3>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start"><i class="fas fa-phone mt-1 mr-3 text-amber-500"></i> +91 94798 58698</li>
+                    <li class="flex items-start"><i class="fas fa-envelope mt-1 mr-3 text-amber-500"></i> prernawellfarefoundation@gmail.com</li>
+                    <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-amber-500"></i> Satna, Madhya Pradesh</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4 border-b border-gray-700 pb-2 inline-block">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-400 hover:text-white transition duration-300"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-xs text-gray-500">
+            &copy; 2025 Prerna Wellfare Foundation. Designed with <i class="fas fa-heart text-amber-600"></i> for a cause.
+        </div>
+    </footer>
+
+    <!-- ================= MODAL FOR FULL BLOG POSTS ================= -->
+    <div id="blog-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeModal()"></div>
+        
+        <!-- Modal Content -->
+        <div class="bg-white w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl relative z-10 transform transition-all modal-content flex flex-col">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 bg-gray-100 hover:bg-gray-200 text-gray-800 rounded-full p-2 z-20 transition">
+                <i class="fas fa-times text-xl w-6 h-6 flex items-center justify-center"></i>
+            </button>
+            
+            <!-- Dynamic Content Area -->
+            <div id="modal-image-container" class="h-64 md:h-80 w-full relative">
+                <img id="modal-img" src="" alt="Blog Image" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 md:left-10 text-white">
+                    <span id="modal-category" class="bg-amber-600 px-3 py-1 rounded text-xs font-bold uppercase tracking-wider mb-2 inline-block">Category</span>
+                    <h2 id="modal-title" class="text-2xl md:text-4xl font-bold font-serif leading-tight">Blog Title Here</h2>
+                </div>
+            </div>
+            
+            <div class="p-6 md:p-10">
+                <div class="flex items-center text-gray-500 text-sm mb-6 border-b border-gray-100 pb-4">
+                    <span id="modal-author"><i class="far fa-user mr-2"></i> Author Name</span>
+                    <span class="mx-4">•</span>
+                    <span id="modal-date"><i class="far fa-calendar-alt mr-2"></i> Date</span>
+                </div>
+                
+                <div id="modal-body" class="prose max-w-none text-gray-700 leading-relaxed font-sans space-y-4">
+                    <!-- Full text will be injected here -->
+                </div>
+
+                <div class="mt-8 pt-8 border-t border-gray-100 text-center">
+                    <p class="text-gray-500 italic mb-4">Enjoyed this story? Share it with your friends.</p>
+                    <div class="flex justify-center space-x-4">
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"><i class="fab fa-facebook-f mr-2"></i> Share</button>
+                        <button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 transition"><i class="fab fa-whatsapp mr-2"></i> WhatsApp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Modal Logic -->
+    <script>
+        // Full Content Data
+        const blogPosts = {
+            'featured': {
+                title: "Why Menstrual Hygiene Education is Urgent in Rural India",
+                category: "Health & Hygiene",
+                image: "https://images.unsplash.com/photo-1594708767771-a7502209ff51?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                author: "Sneha Verma",
+                date: "Oct 12, 2024",
+                body: `
+                    <p>In the quiet villages of Madhya Pradesh, silence often speaks louder than words. When we first visited the village of Rampur, we found that young girls were missing school for 5-6 days every month. The reason wasn't lack of interest in studies, but a natural biological process—menstruation.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">The Reality of the Situation</h3>
+                    <p>Our survey revealed shocking statistics. Over 60% of women in the village were using old rags, ash, or even dried leaves instead of sanitary pads. This wasn't just about poverty; it was about a deep-rooted lack of awareness and shame. Many believed that period blood was 'impure' or 'dirty'.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">How Prerna Intervened</h3>
+                    <p>We launched 'Project Red Pride' with a simple mission: Education first, product second. We realized that giving free pads wouldn't solve the problem if women were too ashamed to dry their undergarments in the sun or dispose of pads correctly.</p>
+                    <p>Our team of doctors conducted 'Chuppi Todo' (Break the Silence) workshops. We used anatomical charts to explain that menstruation is a sign of health, not illness. We created safe spaces where grandmothers, mothers, and daughters could ask questions freely.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">The Impact</h3>
+                    <p>Today, 6 months later, the school attendance of girls in Rampur has increased by 40%. Women have formed 'Pad Banks' where they pool money to buy hygiene products in bulk. The silence is breaking, one conversation at a time.</p>
+                    <p>But our work is far from over. There are thousands of Rampurs waiting for us. Join us in this fight for dignity.</p>
+                `
+            },
+            'myths': {
+                title: "5 Myths About Periods We Need to Stop Believing",
+                category: "Awareness",
+                image: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Prerna Team",
+                date: "Sept 28, 2024",
+                body: `
+                    <p>India is a land of traditions, but sometimes traditions turn into harmful superstitions. Menstruation is surrounded by countless myths that restrict a woman's freedom and affect her mental health. Let's debunk the top 5 myths we encounter in our fieldwork.</p>
+                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                        <li><strong>Myth 1: You shouldn't touch pickles; they will rot.</strong> <br>Fact: There is absolutely no scientific link between menstruation and food spoilage. This is a pure myth used to isolate women from the kitchen.</li>
+                        <li><strong>Myth 2: Period blood is dirty/impure.</strong> <br>Fact: Period blood is just blood and tissue lining shedding from the uterus. It is a natural process that allows human life to exist.</li>
+                        <li><strong>Myth 3: You shouldn't wash your hair.</strong> <br>Fact: Personal hygiene is even more important during periods. A warm bath can actually help relieve cramps.</li>
+                        <li><strong>Myth 4: Physical activity is harmful.</strong> <br>Fact: While rest is good, light exercise or yoga can help reduce pain and improve mood.</li>
+                        <li><strong>Myth 5: You cannot enter temples.</strong> <br>Fact: God created women with this cycle. It is not a sin or impurity. This is a social construct, not a spiritual truth.</li>
+                    </ul>
+                    <p class="mt-4">It is time we question these age-old beliefs and let women live freely, every day of the month.</p>
+                `
+            },
+            'tech': {
+                title: "Smartphones: A Weapon Against Poverty",
+                category: "Technology",
+                image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Rohan Gupta",
+                date: "Sept 15, 2024",
+                body: `
+                    <p>Sunita (34) sells vegetables in a local market in Indore. For years, she dealt only in cash. Often, customers would leave because they didn't have change, or she would lose money due to miscalculation. Her income was stagnant.</p>
+                    <p>When our 'TechSakhi' volunteers met her, she was hesitant. "I am uneducated, how can I use a phone?" she asked. We spent two Sundays teaching her how to use a smartphone, scan QR codes, and check her bank balance.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">The Digital Transformation</h3>
+                    <p>We helped her set up a UPI QR code on her cart. The result was immediate. Tech-savvy customers who rarely carried cash started buying from her. She no longer had to run around looking for change.</p>
+                    <p>"Now, my money goes directly to the bank. I save more because I don't spend the cash in hand," Sunita told us with a beaming smile. Within two months, her daily income increased by 40%.</p>
+                    <p>This is the power of digital literacy. It is not just about Facebook or WhatsApp; it is about financial inclusion and independence.</p>
+                `
+            },
+            'nutrition': {
+                title: "Fighting Anemia: Simple Iron-Rich Diet",
+                category: "Health",
+                image: "https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Dr. Anjali",
+                date: "Aug 20, 2024",
+                body: `
+                    <p>Anemia (low hemoglobin) is a silent killer in rural India. More than 50% of women we screen in our camps are anemic. They complain of constant fatigue, dizziness, and weakness, often dismissing it as "normal" for women.</p>
+                    <p>The tragedy is that the cure is often sitting right in their kitchen. We don't always need expensive supplements.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">The Magic of Local Food</h3>
+                    <p>In our nutrition workshops, we teach women to use simple, cheap ingredients:</p>
+                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                        <li><strong>Iron Kadhai:</strong> Cooking food in iron vessels naturally increases iron content.</li>
+                        <li><strong>Jaggery & Peanuts:</strong> A powerhouse snack for hemoglobin.</li>
+                        <li><strong>Drumstick Leaves (Moringa):</strong> Often available for free in villages, these are superfoods packed with iron.</li>
+                        <li><strong>Lemon:</strong> Adding lemon to food helps the body absorb iron better.</li>
+                    </ul>
+                    <p class="mt-4">Small changes in diet can lead to massive improvements in energy levels and overall health for our hardworking rural women.</p>
+                `
+            },
+            'story': {
+                title: "My First Food Drive: A Sunday to Remember",
+                category: "Volunteer Story",
+                image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Rahul K.",
+                date: "Aug 05, 2024",
+                body: `
+                    <p>I am a 2nd-year engineering student. Weekends usually meant sleeping late or watching movies. But last Sunday, my friend dragged me to Prerna Foundation's 'Project Annapurna' drive.</p>
+                    <p>We gathered at 8 AM to pack 200 meals of Dal-Chawal and Halwa. The energy in the room was infectious. Everyone was laughing, working, and packing boxes with speed.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">The Moment of Truth</h3>
+                    <p>We went to a construction site near the bypass. As we started distributing food, a small boy, maybe 6 years old, came running. He didn't grab the packet; he just stood there looking at it. When I handed it to him, his eyes lit up.</p>
+                    <p>He didn't eat it immediately. He ran back to share it with his younger sister. That moment broke me and built me at the same time. I realized how privileged I am to never worry about my next meal.</p>
+                    <p>I went there to give food, but I came back with a heart full of gratitude. I promised myself that I would dedicate at least one Sunday a month to this cause. It’s the best feeling in the world.</p>
+                `
+            },
+            'update': {
+                title: "Expansion Plan: 5 New Villages in 2025",
+                category: "NGO Update",
+                image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Admin",
+                date: "July 22, 2024",
+                body: `
+                    <p>We are thrilled to announce that Prerna Wellfare Foundation is expanding its footprint! Thanks to the generous support of our donors and the tireless work of our volunteers, we are adopting 5 new villages in the Dewas and Ujjain districts.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">Our Goals for These Villages:</h3>
+                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                        <li><strong>Health:</strong> Establishing a monthly visiting doctor clinic and sanitary pad distribution network.</li>
+                        <li><strong>Education:</strong> Setting up 'Mini-Libraries' in community centers to encourage reading habits among children.</li>
+                        <li><strong>Skills:</strong> Starting sewing classes for women to help them generate a secondary income.</li>
+                    </ul>
+                    <p class="mt-4">The survey phase is complete, and operations will begin from January 2025. We need more hands on deck! If you wish to lead a project in these new areas, please reach out to us.</p>
+                `
+            },
+            'event': {
+                title: "Winter is Coming: Blanket Donation Drive",
+                category: "Event",
+                image: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                author: "Team Prerna",
+                date: "Nov 01, 2024",
+                body: `
+                    <p>As the temperature drops, survival becomes a challenge for those living on the streets. Last year, we distributed over 500 blankets. This year, our target is 1,000.</p>
+                    <h3 class="text-xl font-bold text-gray-800 mt-4">How You Can Help</h3>
+                    <p>We are launching our annual 'Warmth Drive' starting November 15th. You can contribute in three ways:</p>
+                    <ul class="list-disc pl-5 space-y-2 mt-2">
+                        <li><strong>Donate Old Clothes:</strong> Clean sweaters, jackets, and shawls are welcome.</li>
+                        <li><strong>Sponsor a Blanket:</strong> For just ₹200, you can buy a brand new warm blanket for a homeless person.</li>
+                        <li><strong>Volunteer:</strong> Join us for the night distribution drives where we go out to find people sleeping in the cold.</li>
+                    </ul>
+                    <p class="mt-4">Let's ensure that no one shivers this winter. Warmth is a gift everyone deserves.</p>
+                `
+            }
+        };
+
+        function openBlog(id) {
+            const data = blogPosts[id];
+            if (!data) return;
+
+            // Populate Modal
+            document.getElementById('modal-title').innerText = data.title;
+            document.getElementById('modal-category').innerText = data.category;
+            document.getElementById('modal-img').src = data.image;
+            document.getElementById('modal-author').innerHTML = '<i class="far fa-user mr-2"></i> ' + data.author;
+            document.getElementById('modal-date').innerHTML = '<i class="far fa-calendar-alt mr-2"></i> ' + data.date;
+            document.getElementById('modal-body').innerHTML = data.body;
+
+            // Show Modal
+            document.getElementById('blog-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('blog-modal').classList.add('hidden');
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('blog-modal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
